@@ -12,10 +12,9 @@ btn.addEventListener('click', async () => {
         
         const provider = providerSelect.value;
         let url = 'https://lldev.thespacedevs.com/2.2.0/launch/upcoming/?limit=1';
-        
-        //параметр search для фільтрації за назвою
+
         if (provider) {
-            url += `&search=${provider}`; 
+            url += `&lsp__name=${provider}`; 
         }
 
         const response = await fetch(url);
